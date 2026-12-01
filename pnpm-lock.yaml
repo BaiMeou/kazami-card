@@ -19,7 +19,11 @@ importers:
         version: 14.4.0(vue@3.5.46(typescript@6.0.3))
       '@vueuse/integrations':
         specifier: ^14.4.0
+<<<<<<< HEAD
         version: 14.4.0(axios@1.18.1)(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3))
+=======
+        version: 14.4.0(axios@1.18.1)(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3))
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       '@vueuse/shared':
         specifier: ^14.4.0
         version: 14.4.0(vue@3.5.46(typescript@6.0.3))
@@ -76,7 +80,11 @@ importers:
         version: 3.5.46(typescript@6.0.3)
       vue-final-modal:
         specifier: ^4.5.6
+<<<<<<< HEAD
         version: 4.5.6(@vueuse/core@14.4.0(vue@3.5.46(typescript@6.0.3)))(@vueuse/integrations@14.4.0(axios@1.18.1)(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3)))(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3))
+=======
+        version: 4.5.6(@vueuse/core@14.4.0(vue@3.5.46(typescript@6.0.3)))(@vueuse/integrations@14.4.0(axios@1.18.1)(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3)))(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3))
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       vue-router:
         specifier: ^5.6.0
         version: 5.6.0(@vue/compiler-sfc@3.5.46)(pinia@3.0.4(typescript@6.0.3)(vue@3.5.46(typescript@6.0.3)))(vue@3.5.46(typescript@6.0.3))(webpack@5.113.0)
@@ -160,8 +168,13 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0(eslint@10.16.0(jiti@2.7.0))(webpack@5.113.0)
       globals:
+<<<<<<< HEAD
         specifier: ^17.14.0
         version: 17.14.0
+=======
+        specifier: ^17.15.0
+        version: 17.15.0
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       html-inline-css-loader:
         specifier: ^0.2.1
         version: 0.2.1
@@ -2058,8 +2071,13 @@ packages:
   flatted@3.5.1:
     resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
 
+<<<<<<< HEAD
   focus-trap@8.2.4:
     resolution: {integrity: sha512-oy6dj7WZYgMbbpoOA29K5W++473F1zEzdI1oJgPb6x7yWT36YaWedUe6i6YPWEt5quSh0pRMohVyHLWXUxtdxg==}
+=======
+  focus-trap@7.6.5:
+    resolution: {integrity: sha512-7Ke1jyybbbPZyZXFxEftUtxFGLMpE2n6A+z//m4CRDlj0hW+o3iYSmh8nFlYMurOiJVDmJRilUQtJr08KfIxlg==}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
 
   follow-redirects@1.16.3:
     resolution: {integrity: sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A==}
@@ -2145,8 +2163,13 @@ packages:
     resolution: {integrity: sha512-XxwI8EOhVQgWp6iDL+3b0r86f4d6AX6zSU55HfB4ydCEuXLXc5FcYeOu+nnGftS4TEju/11rt4KJPTMgbfmv4A==}
     engines: {node: '>=10.13.0'}
 
+<<<<<<< HEAD
   globals@17.14.0:
     resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+=======
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -5037,14 +5060,22 @@ snapshots:
       '@vueuse/shared': 14.4.0(vue@3.5.46(typescript@6.0.3))
       vue: 3.5.46(typescript@6.0.3)
 
+<<<<<<< HEAD
   '@vueuse/integrations@14.4.0(axios@1.18.1)(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3))':
+=======
+  '@vueuse/integrations@14.4.0(axios@1.18.1)(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3))':
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     dependencies:
       '@vueuse/core': 14.4.0(vue@3.5.46(typescript@6.0.3))
       '@vueuse/shared': 14.4.0(vue@3.5.46(typescript@6.0.3))
       vue: 3.5.46(typescript@6.0.3)
     optionalDependencies:
       axios: 1.18.1
+<<<<<<< HEAD
       focus-trap: 8.2.4
+=======
+      focus-trap: 7.6.5
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
 
   '@vueuse/metadata@10.11.1': {}
 
@@ -6188,7 +6219,11 @@ snapshots:
 
   flatted@3.5.1: {}
 
+<<<<<<< HEAD
   focus-trap@8.2.4:
+=======
+  focus-trap@7.6.5:
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
     dependencies:
       tabbable: 6.5.2
 
@@ -6289,7 +6324,11 @@ snapshots:
     dependencies:
       is-glob: 4.0.3
 
+<<<<<<< HEAD
   globals@17.14.0: {}
+=======
+  globals@17.15.0: {}
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
 
   globalthis@1.0.4:
     dependencies:
@@ -8334,11 +8373,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+<<<<<<< HEAD
   vue-final-modal@4.5.6(@vueuse/core@14.4.0(vue@3.5.46(typescript@6.0.3)))(@vueuse/integrations@14.4.0(axios@1.18.1)(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3)))(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3)):
     dependencies:
       '@vueuse/core': 14.4.0(vue@3.5.46(typescript@6.0.3))
       '@vueuse/integrations': 14.4.0(axios@1.18.1)(focus-trap@8.2.4)(vue@3.5.46(typescript@6.0.3))
       focus-trap: 8.2.4
+=======
+  vue-final-modal@4.5.6(@vueuse/core@14.4.0(vue@3.5.46(typescript@6.0.3)))(@vueuse/integrations@14.4.0(axios@1.18.1)(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3)))(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3)):
+    dependencies:
+      '@vueuse/core': 14.4.0(vue@3.5.46(typescript@6.0.3))
+      '@vueuse/integrations': 14.4.0(axios@1.18.1)(focus-trap@7.6.5)(vue@3.5.46(typescript@6.0.3))
+      focus-trap: 7.6.5
+>>>>>>> d15c13b75048ffee032e7915e3bbab5f70489147
       vue: 3.5.46(typescript@6.0.3)
 
   vue-loader@17.4.2(@vue/compiler-sfc@3.5.46)(vue@3.5.46(typescript@6.0.3))(webpack@5.113.0):
